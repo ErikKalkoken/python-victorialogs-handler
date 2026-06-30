@@ -336,5 +336,3 @@ def _top_package_name(record: logging.LogRecord) -> str:
         return s[0]
 
     return record.name
-    return record.name
-    return record.name
